@@ -8,6 +8,9 @@ Carrer del Cardenal Reig, 4, 08028. Tel. 93 447 27 17 i 677 63 61 83 (el de la b
 ## D'on surt cada cosa
 - Carta completa amb preus: la seva carta digital de Damm (cartadigital.barmanagerapp.com/site/index/show/PUZZLECAFE), traduïda al català a mà
 - Fotos: terrassa (Google Maps) i magdalenes (Instagram)
+- Cerveses i còctels amb preus: la seva carta digital de Damm
+- Comerç associat a Les Corts Comerç 08028 (les-corts.com)
+- Transport (metro, bus i Bicing): parades d'OpenStreetMap; els minuts a peu són aproximats (80 m per minut)
 
 No s'ha inventat res: ni preus, ni horaris, ni opinions. El que falta surt a la web com a espai pendent o amb un enllaç per trucar.
 

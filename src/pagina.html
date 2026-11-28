@@ -61,6 +61,27 @@ h2{font-size:clamp(2.3rem,5vw,3.8rem)}
 .info{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
 @media (max-width:900px){.info{grid-template-columns:1fr}}
 .foot{background:var(--ink);color:#d8c7bd;border:0}
+.drinks{background:#2a1a17;color:#f3e6dc}
+.drinks h2,.drinks h3{color:#fff}
+.drinks .lead{color:#cdb9ad}
+.beers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+@media (max-width:900px){.beers{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.beers{grid-template-columns:1fr}}
+.beer{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:18px 20px;background:rgba(255,255,255,.04)}
+.beer b{display:block;font-family:var(--font-display);font-size:1.25rem;color:#fff}
+.beer small{display:block;color:var(--mustard);font-weight:700;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;margin:2px 0 10px}
+.beer .f{display:flex;flex-wrap:wrap;gap:6px}
+.beer .f span{background:rgba(255,255,255,.08);border-radius:8px;padding:4px 9px;font-size:.86rem}
+.beer .f span em{font-style:normal;color:#cdb9ad;margin-right:4px}
+.cocktails{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin-top:22px}
+@media (max-width:760px){.cocktails{grid-template-columns:1fr}}
+.ck{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.16)}
+.ck b{color:#fff}
+.ck .p{font-weight:800;color:var(--mustard)}
+.ck span.x{grid-column:1/-1;color:#cdb9ad;font-size:.9rem}
+.zero{display:inline-block;background:var(--teal);color:#fff;font-size:.7rem;font-weight:800;border-radius:6px;padding:2px 6px;margin-left:6px;vertical-align:middle}
+.assoc{display:flex;gap:18px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-top:28px}
+.assoc svg{width:48px;height:48px;flex:none}
 </style>
 </head>
 <body>
@@ -92,7 +113,7 @@ h2{font-size:clamp(2.3rem,5vw,3.8rem)}
       </div>
     </div>
     <div class="pic">
-      <img src="{{R}}img/terrassa.jpg" alt="[[La terrassa del Cafè Puzzle al vespre||La terraza del Cafè Puzzle al anochecer]]" width="1200" height="960" fetchpriority="high">
+      <img src="{{R}}img/terrassa.jpg" alt="[[La terrassa del Cafè Puzzle al vespre||La terraza del Cafè Puzzle al anochecer]]" fetchpriority="high" width="1600" height="1200">
       <svg class="piece a" viewBox="0 0 84 104" aria-hidden="true"><use href="#pz" fill="#e7aa2c"/></svg>
       <svg class="piece b" viewBox="0 0 84 104" aria-hidden="true"><use href="#pz" fill="#2c7a7b"/></svg>
     </div>
@@ -225,10 +246,46 @@ h2{font-size:clamp(2.3rem,5vw,3.8rem)}
   </div>
 </section>
 
+<section class="drinks" id="begudes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow" style="color:var(--mustard)">[[Per acompanyar||Para acompañar]]</span><h2>[[Cerveses i còctels||Cervezas y cócteles]]</h2></div>
+      <p class="lead">[[Canyes ben tirades, cerveses sense gluten i sense alcohol, i combinats amb Fever-Tree per a la terrassa.||Cañas bien tiradas, cervezas sin gluten y sin alcohol, y combinados con Fever-Tree para la terraza.]]</p>
+    </div>
+    <div class="beers">
+      <div class="beer reveal"><b>Estrella Damm</b><small>[[Mediterrània||Mediterránea]]</small><div class="f"><span><em>[[canya||caña]]</em>2,20</span><span><em>[[copa||copa]]</em>2,60</span><span><em>[[gerra||jarra]]</em>4,95</span><span><em>33 cl</em>2,60</span></div></div>
+      <div class="beer reveal"><b>Oro</b><small>[[Torrada sense filtrar||Tostada sin filtrar]]</small><div class="f"><span><em>[[canya||caña]]</em>2,45</span><span><em>[[copa||copa]]</em>3,10</span><span><em>[[gerra||jarra]]</em>5,85</span></div></div>
+      <div class="beer reveal"><b>Turia</b><small>[[Torrada||Tostada]]</small><div class="f"><span><em>[[canya||caña]]</em>2,40</span><span><em>[[copa||copa]]</em>2,95</span><span><em>[[gerra||jarra]]</em>5,70</span><span><em>33 cl</em>2,95</span></div></div>
+      <div class="beer reveal"><b>Damm Lemon</b><small>[[La clara mediterrània||La clara mediterránea]]</small><div class="f"><span><em>[[canya||caña]]</em>2,20</span><span><em>[[copa||copa]]</em>2,60</span><span><em>[[gerra||jarra]]</em>4,95</span></div></div>
+      <div class="beer reveal"><b>Victoria</b><small>[[Malaguenya||Malagueña]]</small><div class="f"><span><em>33 cl</em>2,60</span></div></div>
+      <div class="beer reveal"><b>Voll-Damm</b><small>[[Doble malta||Doble malta]]</small><div class="f"><span><em>33 cl</em>2,95</span></div></div>
+      <div class="beer reveal"><b>Keler</b><small>[[La cervesa de Donostia||La cerveza de Donostia]]</small><div class="f"><span><em>33 cl</em>3,00</span></div></div>
+      <div class="beer reveal"><b>Complot IPA</b><small>Mediterranean India Pale Ale</small><div class="f"><span><em>33 cl</em>4,50</span></div></div>
+      <div class="beer reveal"><b>Daura</b><small>[[Sense gluten||Sin gluten]]</small><div class="f"><span><em>33 cl</em>3,30</span></div></div>
+      <div class="beer reveal"><b>Free Damm</b><small>[[0,0 % · també torrada i llimona||0,0 % · también tostada y limón]]</small><div class="f"><span><em>[[clàssica||clásica]]</em>2,70</span><span><em>[[torrada||tostada]]</em>2,85</span><span><em>[[llimona||limón]]</em>2,75</span></div></div>
+    </div>
+    <h3 style="font-size:1.6rem;margin-top:56px">[[Còctels amb Fever-Tree||Cócteles con Fever-Tree]]</h3>
+    <div class="cocktails">
+      <div class="ck"><b>London Mule</b><span class="p">9,00</span><span class="x">[[Ginger beer, ginebra i suc de llima||Ginger beer, ginebra y zumo de lima]]</span></div>
+      <div class="ck"><b>Moscow Mule</b><span class="p">9,00</span><span class="x">[[Ginger beer, vodka i suc de llima||Ginger beer, vodka y zumo de lima]]</span></div>
+      <div class="ck"><b>Mexican Mule</b><span class="p">9,00</span><span class="x">[[Ginger beer, tequila i suc de llima||Ginger beer, tequila y zumo de lima]]</span></div>
+      <div class="ck"><b>Dark and Stormy</b><span class="p">9,00</span><span class="x">[[Ginger beer, rom anyenc, sucre i llima||Ginger beer, ron añejo, azúcar y lima]]</span></div>
+      <div class="ck"><b>Ginger Mojito</b><span class="p">9,00</span><span class="x">[[Ginger beer, rom blanc, sucre, menta i llima||Ginger beer, ron blanco, azúcar, menta y lima]]</span></div>
+      <div class="ck"><b>Paloma</b><span class="p">9,00</span><span class="x">[[Aranja Fever-Tree, tequila i llima||Pomelo Fever-Tree, tequila y lima]]</span></div>
+      <div class="ck"><b>Sicilian Lemonade Fizz</b><span class="p">9,00</span><span class="x">[[Llimonada siciliana, ginebra, sucre i llimona||Limonada siciliana, ginebra, azúcar y limón]]</span></div>
+      <div class="ck"><b>Ron Cooler</b><span class="p">9,00</span><span class="x">[[Ginger ale, rom anyenc, sucre i llimona||Ginger ale, ron añejo, azúcar y limón]]</span></div>
+      <div class="ck"><b>Whisky Cooler</b><span class="p">9,00</span><span class="x">[[Ginger ale, whisky, sucre i llimona||Ginger ale, whisky, azúcar y limón]]</span></div>
+      <div class="ck"><b>Cranberries Fizz <span class="zero">0,0</span></b><span class="p">7,00</span><span class="x">[[Tònica de saüc, suc de nabius, sucre i llimona||Tónica de flor de saúco, zumo de arándanos, azúcar y limón]]</span></div>
+      <div class="ck"><b>Pineapple Ginger <span class="zero">0,0</span></b><span class="p">7,00</span><span class="x">[[Ginger beer, suc de pinya, sucre i llimona||Ginger beer, zumo de piña, azúcar y limón]]</span></div>
+      <div class="ck"><b>Virgin Ginger Mojito <span class="zero">0,0</span></b><span class="p">7,00</span><span class="x">[[Ginger beer, sucre, menta i llima||Ginger beer, azúcar, menta y lima]]</span></div>
+    </div>
+  </div>
+</section>
+
 <section id="on" style="background:#fff;border-top:1.5px solid var(--line)">
   <div class="wrap">
     <div class="duo">
-      <img class="reveal" src="{{R}}img/muffins.jpg" alt="[[Magdalenes casolanes amb festucs||Magdalenas caseras con pistachos]]" loading="lazy" width="1080" height="1080">
+      <img class="reveal" src="{{R}}img/muffins.jpg" alt="[[Magdalenes casolanes amb festucs||Magdalenas caseras con pistachos]]" loading="lazy" width="1080" height="1436">
       <div class="reveal">
         <span class="eyebrow">[[On som||Dónde estamos]]</span>
         <h2>[[Vine a fer un cafè||Ven a tomar un café]]</h2>
@@ -253,6 +310,39 @@ h2{font-size:clamp(2.3rem,5vw,3.8rem)}
       <div class="panel reveal" style="padding:0;overflow:hidden">
         <iframe class="map" style="border-radius:0;height:100%;min-height:300px" title="[[Mapa||Mapa]]" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=2.1101%2C41.3740%2C2.1181%2C41.3789&amp;layer=mapnik&amp;marker=41.37641%2C2.11410"></iframe>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="arribar">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">[[Fàcil d'arribar||Fácil de llegar]]</span><h2>[[Metro, bus i Bicing||Metro, bus y Bicing]]</h2></div>
+      <p class="lead">[[El Puzzle és al principi del carrer del Cardenal Reig, a tres minuts del metro Ernest Lluch.||El Puzzle está al principio de la calle Cardenal Reig, a tres minutos del metro Ernest Lluch.]]</p>
+    </div>
+    <div class="transit" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+      <div class="tr reveal"><span class="ic">M</span><span class="t"><b>Ernest Lluch</b><small><span class="ln l5">L5</span></small></span><span class="min">≈ 3 min</span></div>
+      <div class="tr reveal"><span class="ic">M</span><span class="t"><b>Collblanc</b><small><span class="ln l5">L5</span><span class="ln l9">L9 Sud</span></small></span><span class="min">≈ 5 min</span></div>
+      <div class="tr reveal"><span class="ic">BUS</span><span class="t"><b>Collblanc – Cardenal Reig</b><small><span class="ln b">54</span><span class="ln b">157</span><span class="ln b">D20</span><span class="ln b">H8</span></small></span><span class="min">≈ 1 min</span></div>
+      <div class="tr reveal"><span class="ic">BICI</span><span class="t"><b>Bicing 308</b><small>Cardenal Reig, 11</small></span><span class="min">≈ 1 min</span></div>
+    </div>
+    <div class="assoc reveal">
+      <svg viewBox="0 0 84 104" aria-hidden="true"><use href="#pz" fill="#2c7a7b"/></svg>
+      <p style="margin:0">[[Som comerç associat a <b>Les Corts Comerç 08028</b>, l'associació de comerciants del barri. Comprar a prop fa barri.||Somos comercio asociado a <b>Les Corts Comerç 08028</b>, la asociación de comerciantes del barrio. Comprar cerca hace barrio.]]</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="narrow">
+    <span class="eyebrow">[[Dubtes||Dudas]]</span>
+    <h2>[[Preguntes freqüents||Preguntas frecuentes]]</h2>
+    <div class="faq" style="margin-top:22px">
+      <details><summary>[[Teniu opcions sense gluten?||¿Tenéis opciones sin gluten?]]</summary><div class="a"><p>[[Tenim cervesa sense gluten (Daura) i carta d'al·lèrgens. Demana-la i t'expliquem què pots menjar.||Tenemos cerveza sin gluten (Daura) y carta de alérgenos. Pídela y te contamos qué puedes comer.]]</p></div></details>
+      <details><summary>[[Puc demanar mig entrepà?||¿Puedo pedir medio bocadillo?]]</summary><div class="a"><p>[[Sí: molts entrepans freds i calents es poden demanar sencers o mitjos. Els dos preus surten a la carta.||Sí: muchos bocadillos fríos y calientes se pueden pedir enteros o medios. Los dos precios salen en la carta.]]</p></div></details>
+      <details><summary>[[Feu esmorzars?||¿Hacéis desayunos?]]</summary><div class="a"><p>[[Sí: torrades, entrepans, truites i fins i tot esmorzar anglès complet.||Sí: tostadas, bocadillos, tortillas e incluso desayuno inglés completo.]]</p></div></details>
+      <details><summary>[[Teniu terrassa?||¿Tenéis terraza?]]</summary><div class="a"><p>[[Sí, davant del local, al carrer del Cardenal Reig.||Sí, delante del local, en la calle Cardenal Reig.]]</p></div></details>
+      <details><summary>[[On puc veure la carta de begudes completa?||¿Dónde puedo ver la carta de bebidas completa?]]</summary><div class="a"><p>[[A la nostra <a href="https://cartadigital.barmanagerapp.com/site/index/show/PUZZLECAFE" target="_blank" rel="noopener">carta digital</a>, que també té la carta en anglès i alemany.||En nuestra <a href="https://cartadigital.barmanagerapp.com/site/index/show/PUZZLECAFE" target="_blank" rel="noopener">carta digital</a>, que también tiene la carta en inglés y alemán.]]</p></div></details>
     </div>
   </div>
 </section>
